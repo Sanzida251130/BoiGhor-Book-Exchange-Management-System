@@ -1,0 +1,80 @@
+/* What Our Users Say — testimonials band */
+
+.testimonials-section {
+  position: relative;
+  padding: 72px 24px 88px;
+  overflow: hidden;
+}
+
+.testimonials-section__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 50% at 50% 20%, rgba(201, 169, 98, 0.08), transparent 55%),
+    radial-gradient(ellipse 55% 45% at 12% 80%, rgba(99, 102, 241, 0.08), transparent 50%),
+    radial-gradient(ellipse 45% 40% at 88% 75%, rgba(236, 72, 153, 0.06), transparent 48%);
+  pointer-events: none;
+}
+
+.testimonials-section__inner {
+  position: relative;
+  z-index: 1;
+  width: var(--container);
+  margin-inline: auto;
+  max-width: 100%;
+}
+
+.testimonials-section__header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 44px;
+}
+
+.testimonials-section__title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 4vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.testimonials-section__subtitle {
+  margin: 0;
+  font-size: clamp(0.95rem, 2vw, 1.08rem);
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.testimonials-section__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+@media (min-width: 640px) {
+  .testimonials-section__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .testimonials-section__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  /* Fourth card: center on last row */
+  .testimonials-section__cell:nth-child(4) {
+    grid-column: 1 / -1;
+    max-width: min(100%, 420px);
+    margin-inline: auto;
+    width: 100%;
+  }
+}
+
+.testimonials-section__cell {
+  min-width: 0;
+}

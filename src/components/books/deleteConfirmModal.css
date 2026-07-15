@@ -1,0 +1,127 @@
+.delete-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 12000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(5, 5, 8, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.delete-modal__card {
+  width: min(440px, 100%);
+  padding: 28px 26px 24px;
+  border-radius: var(--radius-lg);
+  background: rgba(18, 18, 28, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.55),
+    0 0 48px rgba(220, 80, 80, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.delete-modal__icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: rgba(220, 80, 80, 0.12);
+  border: 1px solid rgba(220, 80, 80, 0.35);
+  box-shadow: 0 0 28px rgba(220, 80, 80, 0.2);
+}
+
+.delete-modal__icon {
+  width: 26px;
+  height: 26px;
+  color: #f08080;
+}
+
+.delete-modal__title {
+  margin: 0 0 10px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.delete-modal__text {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.delete-modal__text strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.delete-modal__error {
+  margin: -8px 0 14px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  text-align: center;
+  color: #f0a8a8;
+  background: rgba(220, 80, 80, 0.1);
+  border: 1px solid rgba(220, 80, 80, 0.25);
+}
+
+.delete-modal__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.delete-modal__btn {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.delete-modal__btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.delete-modal__btn--cancel {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--glass-border);
+}
+
+.delete-modal__btn--cancel:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(201, 169, 98, 0.35);
+}
+
+.delete-modal__btn--delete {
+  color: #fff;
+  background: linear-gradient(135deg, #e85d5d, #b83232);
+  border-color: rgba(255, 120, 120, 0.35);
+  box-shadow: 0 8px 24px rgba(220, 80, 80, 0.35);
+}
+
+.delete-modal__btn--delete:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 32px rgba(220, 80, 80, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .delete-modal__btn {
+    transition: none;
+  }
+}

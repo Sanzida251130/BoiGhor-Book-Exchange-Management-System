@@ -1,0 +1,116 @@
+/* How BoiGhor Works — homepage band */
+
+.how-it-works {
+  position: relative;
+  padding: 72px 24px 88px;
+  overflow: hidden;
+}
+
+.how-it-works__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 75% 50% at 50% 100%, rgba(99, 102, 241, 0.1), transparent 55%),
+    radial-gradient(ellipse 55% 45% at 10% 30%, rgba(201, 169, 98, 0.1), transparent 50%),
+    radial-gradient(ellipse 45% 40% at 90% 20%, rgba(236, 72, 153, 0.06), transparent 48%);
+  pointer-events: none;
+}
+
+.how-it-works__inner {
+  position: relative;
+  z-index: 1;
+  width: var(--container);
+  margin-inline: auto;
+  max-width: 100%;
+}
+
+.how-it-works__header {
+  text-align: center;
+  max-width: 620px;
+  margin-inline: auto;
+  margin-bottom: 48px;
+}
+
+.how-it-works__title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 4vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.how-it-works__subtitle {
+  margin: 0;
+  font-size: clamp(0.95rem, 2vw, 1.08rem);
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.how-it-works__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+@media (min-width: 640px) {
+  .how-it-works__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .how-it-works__cell:nth-child(5) {
+    grid-column: 1 / -1;
+    max-width: min(100%, 440px);
+    margin-inline: auto;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .how-it-works__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(28px, 44px) minmax(0, 1fr) minmax(28px, 44px) minmax(0, 1fr);
+    gap: 0 12px;
+    align-items: center;
+  }
+
+  .how-it-works__cell:nth-child(5) {
+    grid-column: auto;
+    max-width: none;
+    margin-inline: 0;
+    width: auto;
+  }
+}
+
+.how-it-works__cell {
+  min-width: 0;
+}
+
+.how-it-works__connector {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  color: rgba(201, 169, 98, 0.5);
+}
+
+@media (min-width: 1024px) {
+  .how-it-works__connector {
+    display: flex;
+  }
+}
+
+.how-it-works__connector-dash {
+  width: 100%;
+  max-width: 36px;
+  height: 0;
+  border-top: 2px dashed rgba(255, 255, 255, 0.14);
+}
+
+.how-it-works__connector-arrow {
+  font-size: 1rem;
+  line-height: 1;
+  opacity: 0.85;
+}

@@ -1,0 +1,71 @@
+/* BoiGhor in Numbers — platform impact band */
+
+.stats-section {
+  position: relative;
+  padding: 72px 24px 88px;
+  overflow: hidden;
+}
+
+.stats-section__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(201, 169, 98, 0.11), transparent 52%),
+    radial-gradient(ellipse 50% 45% at 85% 70%, rgba(99, 102, 241, 0.09), transparent 50%),
+    radial-gradient(ellipse 45% 40% at 15% 75%, rgba(236, 72, 153, 0.06), transparent 48%);
+  pointer-events: none;
+}
+
+.stats-section__inner {
+  position: relative;
+  z-index: 1;
+  width: var(--container);
+  margin-inline: auto;
+  max-width: 100%;
+}
+
+.stats-section__header {
+  text-align: center;
+  max-width: 640px;
+  margin-inline: auto;
+  margin-bottom: 44px;
+}
+
+.stats-section__title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 4vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.stats-section__subtitle {
+  margin: 0;
+  font-size: clamp(0.95rem, 2vw, 1.08rem);
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.stats-section__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 640px) {
+  .stats-section__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .stats-section__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+.stats-section__cell {
+  min-width: 0;
+}

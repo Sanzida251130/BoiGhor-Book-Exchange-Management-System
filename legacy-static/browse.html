@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BoiGhor - Browse Books</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Floating glass nav -->
+    <header class="site-header">
+      <div class="nav-wrapper">
+        <div class="brand">BoiGhor</div>
+
+        <nav class="nav-center" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="browse.html">Browse</a>
+          <a href="add-book.html">Add Book</a>
+          <a href="login.html">Login</a>
+        </nav>
+
+        <div class="nav-right">
+          <button class="nav-hamburger" type="button" aria-label="Menu" disabled>
+            <span class="nav-hamburger-line"></span>
+            <span class="nav-hamburger-line"></span>
+            <span class="nav-hamburger-line"></span>
+          </button>
+
+          <div class="nav-cta">
+            <a href="add-book.html" class="cta-btn">
+              Get in Touch
+              <span class="cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section aria-labelledby="browse-title">
+        <div class="section-title">
+          <h2 id="browse-title">Browse Books</h2>
+          <p>Static catalog (demo)</p>
+        </div>
+
+        <div class="cards-grid" role="list">
+          <!-- Card 1 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">The Hobbit</p>
+                <p class="book-text">Author: J.R.R. Tolkien</p>
+                <p class="book-text">Condition: Good</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="The Hobbit"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">The Catcher in the Rye</p>
+                <p class="book-text">Author: J.D. Salinger</p>
+                <p class="book-text">Condition: Fair</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="The Catcher in the Rye"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">Dune</p>
+                <p class="book-text">Author: Frank Herbert</p>
+                <p class="book-text">Condition: Like New</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="Dune"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">The Alchemist</p>
+                <p class="book-text">Author: Paulo Coelho</p>
+                <p class="book-text">Condition: Good</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="The Alchemist"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">The Color Purple</p>
+                <p class="book-text">Author: Alice Walker</p>
+                <p class="book-text">Condition: Fair</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="The Color Purple"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">The Name of the Wind</p>
+                <p class="book-text">Author: Patrick Rothfuss</p>
+                <p class="book-text">Condition: Like New</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="The Name of the Wind"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">Brave New World</p>
+                <p class="book-text">Author: Aldous Huxley</p>
+                <p class="book-text">Condition: Good</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="Brave New World"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="card" role="listitem">
+            <div class="book-cover" aria-hidden="true">Cover</div>
+            <div class="card-body">
+              <div class="book-meta">
+                <p class="book-title">The Road</p>
+                <p class="book-text">Author: Cormac McCarthy</p>
+                <p class="book-text">Condition: Poor</p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-action="request-exchange"
+                data-book-title="The Road"
+              >
+                Request Exchange
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer>
+      <div class="container">
+        <div>© <span id="year"></span> BoiGhor. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

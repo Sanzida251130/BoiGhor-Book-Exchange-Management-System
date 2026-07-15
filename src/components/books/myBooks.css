@@ -1,0 +1,123 @@
+.my-books-page {
+  padding-bottom: 80px;
+}
+
+.my-books__glow {
+  position: absolute;
+  width: min(380px, 50vw);
+  height: min(380px, 50vw);
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  opacity: 0.45;
+  top: 12%;
+  right: -8%;
+  background: radial-gradient(circle, rgba(201, 169, 98, 0.22), transparent 70%);
+}
+
+.my-books__header {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.my-books__eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.my-books__title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+}
+
+.my-books__subtitle {
+  margin: 0;
+  max-width: 560px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.my-books__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.my-books__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.my-books__cell {
+  min-width: 0;
+}
+
+.my-books__empty {
+  text-align: center;
+  padding: 56px 28px;
+  border-radius: var(--radius-lg);
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px);
+}
+
+.my-books__empty-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+.my-books__empty h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.my-books__empty p {
+  margin: 0 0 20px;
+  color: var(--text-muted);
+}
+
+.my-books__cta {
+  display: inline-flex;
+  padding: 12px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #1a1308;
+  background: linear-gradient(135deg, var(--accent), #a8844a);
+  box-shadow: 0 8px 28px rgba(201, 169, 98, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.my-books__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(201, 169, 98, 0.3);
+}
+
+.my-books__error {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: var(--radius-md);
+  color: #f0a8a8;
+  background: rgba(220, 80, 80, 0.1);
+  border: 1px solid rgba(220, 80, 80, 0.25);
+}
+
+.my-books__skeleton {
+  height: 420px;
+  border-radius: var(--radius-lg);
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  animation: featured-shimmer 1.4s ease-in-out infinite;
+  background-size: 200% 100%;
+  background-image: linear-gradient(90deg, var(--bg-elevated) 0%, rgba(255, 255, 255, 0.06) 50%, var(--bg-elevated) 100%);
+}

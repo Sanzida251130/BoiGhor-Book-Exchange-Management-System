@@ -1,0 +1,118 @@
+/* Step card — glass surface, matches BoiGhor category / featured tokens */
+
+.step-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  height: 100%;
+  padding: 28px 22px 26px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(155deg, rgba(22, 22, 32, 0.78), rgba(12, 12, 18, 0.52));
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 8px 36px rgba(0, 0, 0, 0.38);
+  overflow: hidden;
+  transition: transform 0.45s cubic-bezier(0.33, 1, 0.68, 1), box-shadow 0.45s ease, border-color 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .step-card {
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+}
+
+.step-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.48), 0 0 48px rgba(201, 169, 98, 0.12);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .step-card:hover {
+    transform: none;
+  }
+}
+
+.step-card__glow {
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle at 50% 0%, rgba(201, 169, 98, 0.14), transparent 52%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.step-card__badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 6px 10px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  background: rgba(201, 169, 98, 0.12);
+  border: 1px solid rgba(201, 169, 98, 0.28);
+  border-radius: 999px;
+}
+
+.step-card__icon-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 88px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.step-card__icon {
+  font-size: 2.65rem;
+  line-height: 1;
+  display: block;
+  animation: step-card-icon-float 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .step-card__icon {
+    animation: none;
+  }
+}
+
+@keyframes step-card-icon-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.step-card__title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.12rem, 2.4vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+.step-card__description {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 28ch;
+  font-size: clamp(0.9rem, 1.8vw, 0.98rem);
+  color: var(--text-muted);
+  line-height: 1.55;
+}

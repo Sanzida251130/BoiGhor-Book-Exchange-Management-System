@@ -1,0 +1,174 @@
+/* Owner manage controls — delete, status, premium hover */
+
+.book-card--manage {
+  position: relative;
+}
+
+.book-card--manage::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(201, 169, 98, 0.2), transparent 50%, rgba(220, 80, 80, 0.15));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.book-card--manage:hover::after {
+  opacity: 1;
+}
+
+.book-card__delete {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  cursor: pointer;
+  border: 1px solid rgba(255, 120, 120, 0.4);
+  background: linear-gradient(135deg, rgba(232, 93, 93, 0.95), rgba(184, 50, 50, 0.95));
+  box-shadow: 0 6px 20px rgba(220, 80, 80, 0.35);
+  opacity: 1;
+  transform: none;
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.book-card--manage:hover .book-card__delete,
+.book-card__delete:focus-visible {
+  transform: translateY(-1px);
+}
+
+.book-card__delete:hover:not(:disabled) {
+  box-shadow: 0 10px 28px rgba(220, 80, 80, 0.5);
+}
+
+.book-card__delete:disabled {
+  opacity: 1;
+  cursor: wait;
+}
+
+.book-card__delete svg {
+  width: 14px;
+  height: 14px;
+}
+
+.book-card--deleting {
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+.book-card__price {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.book-card__badge--status {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--glass-border);
+  color: var(--text-muted);
+  text-transform: none;
+  font-size: 0.72rem;
+}
+
+.book-card__badge--status-available {
+  color: #9fd4a8;
+  border-color: rgba(120, 200, 140, 0.35);
+}
+
+.book-card__badge--status-exchanged,
+.book-card__badge--status-sold,
+.book-card__badge--status-donated {
+  color: var(--text-muted);
+}
+
+.book-card__status-field {
+  margin-top: 4px;
+}
+
+.book-card__status-select {
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  cursor: pointer;
+}
+
+.book-card__status-select:focus {
+  outline: none;
+  border-color: rgba(201, 169, 98, 0.45);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+.book-card__manage-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.book-card__delete-inline {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  border: 1px solid rgba(255, 120, 120, 0.4);
+  background: linear-gradient(135deg, #e85d5d, #b83232);
+  box-shadow: 0 6px 18px rgba(220, 80, 80, 0.3);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.book-card__delete-inline:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(220, 80, 80, 0.4);
+}
+
+.book-card__delete-inline:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.book-card__delete-inline svg {
+  width: 15px;
+  height: 15px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-card__delete,
+  .book-card--manage::after {
+    transition: none;
+  }
+}

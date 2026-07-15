@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BoiGhor - Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Floating glass nav -->
+    <header class="site-header">
+      <div class="nav-wrapper">
+        <div class="brand">BoiGhor</div>
+
+        <nav class="nav-center" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="browse.html">Browse</a>
+          <a href="add-book.html">Add Book</a>
+          <a href="login.html">Login</a>
+        </nav>
+
+        <div class="nav-right">
+          <button class="nav-hamburger" type="button" aria-label="Menu" disabled>
+            <span class="nav-hamburger-line"></span>
+            <span class="nav-hamburger-line"></span>
+            <span class="nav-hamburger-line"></span>
+          </button>
+
+          <div class="nav-cta">
+            <a href="add-book.html" class="cta-btn">
+              Get in Touch
+              <span class="cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section aria-labelledby="login-title">
+        <div class="section-title">
+          <h2 id="login-title">Login</h2>
+          <p>Demo-only login UI</p>
+        </div>
+
+        <div class="form-card">
+          <form data-demo-form="true" action="#" method="post">
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+              />
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Login</button>
+              <a class="btn btn-ghost" href="login.html#register" aria-label="Go to register section">
+                Register
+              </a>
+            </div>
+
+            <!--
+              Register page/form is intentionally not implemented yet.
+              This link is a placeholder for future work.
+            -->
+          </form>
+        </div>
+
+        <!-- Register placeholder (kept simple per requirements) -->
+        <div id="register" class="form-card register-placeholder">
+          <h3>Register</h3>
+          <p class="book-text">
+            Registration UI is not implemented yet. This section exists as a placeholder
+            so the navbar link and “Register” anchor have a target.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer>
+      <div class="container">
+        <div>© <span id="year"></span> BoiGhor. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

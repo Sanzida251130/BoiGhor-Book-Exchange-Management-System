@@ -1,0 +1,54 @@
+### BoiGhor Book API — quick requests (VS Code REST Client)
+### Replace {{baseUrl}}, {{token}}, {{bookId}}.
+
+@baseUrl = http://localhost:5000
+@token = PASTE_JWT_FROM_LOGIN
+@bookId = PASTE_BOOK_ID
+
+### Login
+POST {{baseUrl}}/api/users/login
+Content-Type: application/json
+
+{
+  "email": "you@example.com",
+  "password": "yourpassword"
+}
+
+### List books (optional filters)
+GET {{baseUrl}}/api/books?category=Programming&status=Available&condition=Good&exchangeType=Sell&institution=DU&area=Dhanmondi
+
+### Single book
+GET {{baseUrl}}/api/books/{{bookId}}
+
+### My books
+GET {{baseUrl}}/api/books/my/books
+Authorization: Bearer {{token}}
+
+### Create book — use Postman “form-data”: field “image” = File; other fields = Text (see chat / docs)
+### POST {{baseUrl}}/api/books  + Authorization: Bearer {{token}}
+
+### Update book (JSON — no new image)
+PUT {{baseUrl}}/api/books/{{bookId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "Updated title",
+  "exchangeType": "Exchange"
+}
+
+### Update status
+PATCH {{baseUrl}}/api/books/{{bookId}}/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "status": "Sold"
+}
+
+### Delete book
+DELETE {{baseUrl}}/api/books/{{bookId}}
+Authorization: Bearer {{token}}
+
+### Open cover in browser (after create)
+GET {{baseUrl}}/uploads/example-filename.webp

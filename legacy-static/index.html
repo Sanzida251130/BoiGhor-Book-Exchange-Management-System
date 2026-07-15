@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BoiGhor - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="page-home page-loading" aria-busy="true">
+  <div class="loading-container" aria-hidden="true">
+    <div class="loading-screen">
+      <div class="rounded-div-wrap top">
+        <div class="rounded-div"></div>
+      </div>
+      <div class="loading-words">
+        <h2 class="home-active home-active-first">
+          <span class="dot"></span>Hello
+        </h2>
+        <h2 class="home-active">
+          <span class="dot"></span>Bonjour
+        </h2>
+        <h2 class="home-active">
+          <span class="dot"></span>স্বাগতম
+        </h2>
+        <h2 class="home-active">
+          <span class="dot"></span>Ciao
+        </h2>
+        <h2 class="home-active">
+          <span class="dot"></span>Olá
+        </h2>
+        <h2 class="home-active home-active-jap">
+          <span class="dot"></span>ようこそ
+        </h2>
+        <h2 class="home-active">
+          <span class="dot"></span>Hallå
+        </h2>
+        <h2 class="home-active">
+          <span class="dot"></span>Guten Tag
+        </h2>
+        <h2 class="home-active-last">
+          <span class="dot"></span>Hallo
+        </h2>
+        <h2 class="active">
+          <span class="dot"></span>BoiGhor
+        </h2>
+      </div>
+      <div class="rounded-div-wrap bottom">
+        <div class="rounded-div"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating glass nav (over hero video) -->
+  <header class="site-header once-in">
+    <div class="nav-wrapper">
+      <div class="brand">BoiGhor</div>
+
+      <nav class="nav-center" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="add-book.html">Add Book</a>
+        <a href="login.html">Login</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="nav-hamburger" type="button" aria-label="Menu" disabled>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+        </button>
+
+        <div class="nav-cta">
+          <a href="add-book.html" class="cta-btn">
+            Get in Touch
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="once-in">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Hero background video (kept behind text for readability) -->
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" src="assets/video/hero3.mp4" autoplay muted loop playsinline></video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-copy">
+        <div class="hero-row hero-row--primary">
+          <p id="hero-title" class="hero-heading">Stories that travel from one reader to another.</p>
+          <div class="hero-indicator" aria-hidden="true">Scroll to explore</div>
+        </div>
+        <div class="hero-row hero-row--secondary">
+          <h2 class="hero-kicker">Community Book Exchange</h2>
+          <p class="hero-text">
+            BoiGhor connects readers who believe books deserve more than one life.
+            Discover pre-loved titles, share your collection, and keep meaningful
+            stories moving through a growing community of curious minds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us (premium, animated) -->
+    <section class="about-section" aria-labelledby="about-boighor-title">
+      <div class="about-container">
+        <div class="about-content">
+          <!-- Small title + diamond icon -->
+          <div class="about-kicker">
+            <span class="about-kicker__diamond" aria-hidden="true"></span>
+            <span class="about-kicker__text">About Boighor</span>
+          </div>
+
+          <!-- Large heading (SplitType will wrap each line) -->
+          <p class="about-heading" id="about-boighor-title">
+            We help readers exchange books, discover new stories, and build meaningful connections through a shared love
+            of reading.
+          </p>
+
+          <!-- CTA (two identical lines reveal on hover) -->
+          <button class="about-button" type="button">
+            <span class="about-button__arrow" aria-hidden="true">→</span>
+
+            <span class="about-button__label-wrap" aria-hidden="true">
+              <span class="about-button__label-inner">
+                <span class="about-button__label-line">Who we are</span>
+                <span class="about-button__label-line">Who we are</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Collection: architectural grid + staggered row (GSAP .block) -->
+    <div class="container">
+      <section class="product-collection" aria-labelledby="product-collection-title">
+        <div class="collection-heading">
+          <h2 id="product-collection-title">PRODUCT COLLECTION</h2>
+          <p>High-design swaps from the community, curated into your next read.</p>
+        </div>
+
+        <!-- Row 1: CSS Grid — hero card (≈45%) | copy (≈40%), copy vertically centered -->
+        <div class="collection-hero-grid">
+          <article class="product-card product-card--book1 block">
+            <div class="product-card__media" aria-hidden="true"></div>
+            <div class="product-card__text">
+              <h3 class="product-card__title">Fiction</h3>
+              <p class="product-card__meta">Stories, novels, classics</p>
+              <span class="product-card__tag">Literary picks</span>
+            </div>
+          </article>
+
+          <div class="collection-hero-copy">
+            <p class="collection-hero-lead">
+              Browse curated categories filled with community favorites, timeless classics, and books ready for their
+              next reader.
+            </p>
+            <button class="about-button collection-hero-cta" type="button">
+              <span class="about-button__arrow" aria-hidden="true">→</span>
+              <span class="about-button__label-wrap" aria-hidden="true">
+                <span class="about-button__label-inner">
+                  <span class="about-button__label-line">Explore Categories</span>
+                  <span class="about-button__label-line">Explore Categories</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Row 2: CSS Grid — staggered columns (right highest, then middle, then left) -->
+        <div class="collection-scatter-grid" aria-label="Category cards">
+          <article class="product-card product-card--book2 block">
+            <div class="product-card__media" aria-hidden="true"></div>
+            <div class="product-card__text">
+              <h3 class="product-card__title">Self Improvement</h3>
+              <p class="product-card__meta">Habits, mindset, productivity</p>
+              <span class="product-card__tag">Personal growth</span>
+            </div>
+          </article>
+
+          <article class="product-card product-card--book3 block">
+            <div class="product-card__media" aria-hidden="true"></div>
+            <div class="product-card__text">
+              <h3 class="product-card__title">Finance</h3>
+              <p class="product-card__meta">Money, business, investing</p>
+              <span class="product-card__tag">Wealth &amp; work</span>
+            </div>
+          </article>
+
+          <article class="product-card product-card--book4 block">
+            <div class="product-card__media" aria-hidden="true"></div>
+            <div class="product-card__text">
+              <h3 class="product-card__title">History</h3>
+              <p class="product-card__meta">Culture, wars, civilizations</p>
+              <span class="product-card__tag">Past &amp; place</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- Best Sellers (editorial list style) -->
+    <section class="best-sellers" aria-labelledby="best-sellers-heading">
+      <div class="best-sellers-container">
+        <div class="best-sellers-header">
+          <div class="best-sellers-kicker-wrap">
+            <p class="best-sellers-kicker">Best Sellers</p>
+            <p class="best-sellers-heading" id="best-sellers-heading">
+              These are the books readers exchange, recommend, and revisit the most.
+            </p>
+          </div>
+
+          <button class="best-seller-button" type="button">
+            <span class="best-seller-button__label-wrap" aria-hidden="true">
+              <span class="best-seller-button__label-inner">
+                <span class="best-seller-button__label-line">Explore all books</span>
+                <span class="best-seller-button__label-line">Explore all books</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <div class="best-seller-list" role="list">
+          <a class="best-seller-item" href="browse.html" role="listitem">
+            <h3 class="best-seller-title">Atomic Habits</h3>
+            <ul class="best-seller-tags" aria-label="Categories">
+              <li>Self Improvement</li>
+              <li>Productivity</li>
+              <li>Psychology</li>
+            </ul>
+            <div class="best-seller-image-wrap" aria-hidden="true">
+              <img class="best-seller-image" src="assets/images/books/atomic-habits.jpg" alt="" />
+            </div>
+            <span class="best-seller-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="best-seller-item" href="browse.html" role="listitem">
+            <h3 class="best-seller-title">The Alchemist</h3>
+            <ul class="best-seller-tags" aria-label="Categories">
+              <li>Fiction</li>
+              <li>Adventure</li>
+              <li>Philosophy</li>
+            </ul>
+            <div class="best-seller-image-wrap" aria-hidden="true">
+              <img class="best-seller-image" src="assets/images/books/the-alchemist.jpg" alt="" />
+            </div>
+            <span class="best-seller-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="best-seller-item" href="browse.html" role="listitem">
+            <h3 class="best-seller-title">Ikigai</h3>
+            <ul class="best-seller-tags" aria-label="Categories">
+              <li>Personal Growth</li>
+              <li>Lifestyle</li>
+            </ul>
+            <div class="best-seller-image-wrap" aria-hidden="true">
+              <img class="best-seller-image" src="assets/images/books/ikigai.jpg" alt="" />
+            </div>
+            <span class="best-seller-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="best-seller-item" href="browse.html" role="listitem">
+            <h3 class="best-seller-title">Rich Dad Poor Dad</h3>
+            <ul class="best-seller-tags" aria-label="Categories">
+              <li>Finance</li>
+              <li>Self Improvement</li>
+            </ul>
+            <div class="best-seller-image-wrap" aria-hidden="true">
+              <img class="best-seller-image" src="assets/images/books/rich-dad-poor-dad.jpg" alt="" />
+            </div>
+            <span class="best-seller-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="best-seller-item" href="browse.html" role="listitem">
+            <h3 class="best-seller-title">The Psychology of Money</h3>
+            <ul class="best-seller-tags" aria-label="Categories">
+              <li>Finance</li>
+              <li>Mindset</li>
+              <li>Wealth</li>
+            </ul>
+            <div class="best-seller-image-wrap" aria-hidden="true">
+              <img class="best-seller-image" src="assets/images/books/psychology-of-money.jpg" alt="" />
+            </div>
+            <span class="best-seller-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer>
+    <div class="container">
+      <div>© <span id="year"></span> BoiGhor. All rights reserved.</div>
+      <!-- Note: year is set by JS/script.js -->
+    </div>
+  </footer>
+
+  <div class="premium-cursor" aria-hidden="true">
+    <span class="premium-cursor-label"></span>
+  </div>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
